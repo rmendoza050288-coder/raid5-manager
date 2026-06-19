@@ -1,0 +1,18 @@
+# AI context / prompt files — not needed in the public repo
+raid-zilla.json
+raid-zilla.md
+
+# macOS
+.DS_Store
+__MACOSX/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
